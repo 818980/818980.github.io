@@ -1,0 +1,17 @@
+{
+  "name": "emberwing-endless-skies",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs prod",
+    "test": "node build.cjs && node qa.cjs",
+    "test:audio": "npm run build && node audio-check.cjs 烬翼·无尽空域.html check"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1"
+  }
+}
